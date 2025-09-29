@@ -1,0 +1,79 @@
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/Inter-VariableFont_slnt,wght.ttf") format(truetype);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --Verde: hsl(75, 94%, 57%);
+
+  --White: hsl(0, 0%, 100%);
+
+  --Gray-700: hsl(0, 0%, 20%);
+  --Gray-800: hsl(0, 0%, 12%);
+  --Gray-900: hsl(0, 0%, 8%);
+}
+
+body {
+  height: 100dvh;
+  font-size: 14px;
+  background: var(--Gray-900);
+  color: var(--White);
+  font-family: "Inter", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  background: var(--Gray-800);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 7%;
+  border-radius: 12px;
+}
+
+img {
+  width: 90px;
+  border-radius: 100%;
+  margin-bottom: 20px;
+}
+
+span {
+  color: var(--Verde);
+}
+
+p {
+  padding: 20px 0;
+  font-weight: 300;
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  text-align: center;
+}
+
+.social-links a {
+  text-decoration: none;
+  color: var(--White);
+  background: var(--Gray-700);
+  padding: 12px;
+  border-radius: 8px;
+  transition: all .2s ease-in-out;
+}
+
+.social-links a:hover,
+.social-links a:active {
+  background: var(--Verde);
+  color: var(--Gray-900);
+}
